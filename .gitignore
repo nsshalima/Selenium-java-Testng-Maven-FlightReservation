@@ -1,0 +1,8 @@
+target/
+reports/
+screenshots/
+.idea/
+.project
+.classpath
+.settings/
+*.log
